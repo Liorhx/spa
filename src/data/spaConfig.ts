@@ -39,8 +39,10 @@ export interface Testimonial {
   name: string;
   role: string;
   treatment: string;
+  dateLabel: string;
   quote: string;
   rating: number;
+  verified?: boolean;
 }
 
 export const SITE_CONFIG = {
@@ -330,27 +332,66 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Ananya Verma",
     role: "Architectural Consultant",
     treatment: "Hot Stone Massage",
+    dateLabel: "2 weeks ago",
     quote:
       "The moment you step past the stone foyer, the city simply disappears. My therapist checked every pressure point, and the heated basalt ritual melted months of desk tension.",
     rating: 5,
+    verified: true,
   },
   {
     id: "test-2",
     name: "Rohan & Meera Kapoor",
     role: "Anniversary Guests",
-    treatment: "Royal Couple's Retreat",
+    treatment: "Couple Spa",
+    dateLabel: "1 month ago",
     quote:
       "Impeccably private, unhurried, and deeply restorative. The candlelit couple suite, fresh rose-petal soak, and herbal tea afterward felt worthy of a five-star resort.",
     rating: 5,
+    verified: true,
   },
   {
     id: "test-3",
     name: "Dr. Siddharth Nair",
-    role: "Surgeon",
+    role: "Orthopedic Surgeon",
     treatment: "Deep Tissue Massage",
+    dateLabel: "3 weeks ago",
     quote:
       "Rarely do you find therapists with genuine anatomical precision combined with such calm hospitality. It has become my essential monthly reset.",
     rating: 5,
+    verified: true,
+  },
+  {
+    id: "test-4",
+    name: "Kavita Deshmukh",
+    role: "Creative Director",
+    treatment: "Aromatherapy",
+    dateLabel: "1 month ago",
+    quote:
+      "Choosing my warm sandalwood and vetiver blend before the massage set the tone immediately. I walked out feeling lighter and slept deeply for days.",
+    rating: 5,
+    verified: true,
+  },
+  {
+    id: "test-5",
+    name: "Arjun Malhotra",
+    role: "Marathon Runner",
+    treatment: "Swedish Massage",
+    dateLabel: "5 weeks ago",
+    quote:
+      "Warm linen tables, zero rush, and rhythmic long strokes that eased my legs and lower back without discomfort. Truly serene atmosphere.",
+    rating: 5,
+    verified: true,
+  },
+  {
+    id: "test-6",
+    name: "Neha & Kabir Bedi",
+    role: "Weekend Wellness Guests",
+    treatment: "Body Scrub",
+    dateLabel: "6 weeks ago",
+    quote:
+      "The Himalayan mineral polish left our skin glowing and soft without harsh abrasives. Pairing it with the silent tea lounge made our whole afternoon.",
+    rating: 5,
+    verified: true,
   },
 ];
 

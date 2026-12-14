@@ -1,35 +1,53 @@
 "use client";
 
-import Image from "next/image";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowRight, Sparkles } from "lucide-react";
-import { SPA_IMAGES } from "@/data/spaConfig";
+import { ArrowDown, ArrowRight, Pause, Play, Sparkles } from "lucide-react";
 
 interface HeroSectionProps {
   onBookExperience: () => void;
 }
 
 export default function HeroSection({ onBookExperience }: HeroSectionProps) {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [isPlaying, setIsPlaying] = useState(true);
+
+  const togglePlayback = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) {
+      void video.play();
+      setIsPlaying(true);
+    } else {
+      video.pause();
+      setIsPlaying(false);
+    }
+  };
+
   return (
     <section
       id="home"
       className="relative flex min-h-[88vh] items-center justify-center overflow-hidden bg-[#1F1D1A] sm:min-h-[92vh]"
     >
-      {/* Full-bleed luxury spa background */}
-      <Image
-        src={SPA_IMAGES.hero}
-        alt="Serene luxury spa sanctuary with warm stone walls and candlelit hydrotherapy reflection pool"
-        fill
-        priority
-        fetchPriority="high"
-        sizes="100vw"
-        className="object-cover object-center"
-      />
+      {/* Live Client Spa Treatment Background Video */}
+      <video
+        ref={videoRef}
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        poster="/images/hero-video-poster.webp"
+        aria-label="Client receiving a soothing luxury spa massage treatment"
+        className="absolute inset-0 h-full w-full object-cover object-center"
+      >
+        <source src="/videos/hero-spa.mp4" type="video/mp4" />
+      </video>
 
-      {/* Subtle architectural dark veil for crisp contrast without muddy gradients */}
+      {/* Subtle architectural dark veil for crisp contrast */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[#1F1D1A]/52"
+        className="absolute inset-0 bg-[#1F1D1A]/50"
       />
 
       <div className="relative z-10 mx-auto max-w-4xl px-4 py-20 text-center sm:px-6 lg:px-8">
@@ -87,11 +105,31 @@ export default function HeroSection({ onBookExperience }: HeroSectionProps) {
         </motion.div>
       </div>
 
+      {/* Subtle Ambient Video Control */}
+      <button
+        type="button"
+        onClick={togglePlayback}
+        aria-label={isPlaying ? "Pause background video" : "Play background video"}
+        className="absolute bottom-6 right-5 z-20 inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-[#1F1D1A]/55 px-3 py-1.5 text-[11px] font-medium text-[#FAF8F4] backdrop-blur-sm transition hover:bg-[#1F1D1A]/80 sm:bottom-7 sm:right-8"
+      >
+        {isPlaying ? (
+          <>
+            <Pause className="h-3 w-3" />
+            <span className="hidden sm:inline">Pause Film</span>
+          </>
+        ) : (
+          <>
+            <Play className="h-3 w-3" />
+            <span className="hidden sm:inline">Play Film</span>
+          </>
+        )}
+      </button>
+
       {/* Subtle Scroll Cue */}
       <a
         href="#about"
         aria-label="Scroll to About section"
-        className="absolute bottom-7 left-1/2 -translate-x-1/2 text-[#FAF8F4]/75 transition hover:text-[#FAF8F4]"
+        className="absolute bottom-7 left-1/2 z-10 -translate-x-1/2 text-[#FAF8F4]/75 transition hover:text-[#FAF8F4]"
       >
         <motion.div
           animate={{ y: [0, 6, 0] }}

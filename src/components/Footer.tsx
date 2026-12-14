@@ -100,6 +100,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/#reviews" className="transition hover:text-white">
+                  Guest Reviews
+                </Link>
+              </li>
+              <li>
                 <Link href="/#booking" className="transition hover:text-white">
                   Book Appointment
                 </Link>
