@@ -13,7 +13,7 @@ export default function LocationContactSection() {
   return (
     <section
       id="contact"
-      className="scroll-mt-20 bg-[#F2EDE4]/65 py-16 sm:py-24"
+      className="scroll-mt-20 bg-[#F2EDE4]/65 py-10 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -22,10 +22,10 @@ export default function LocationContactSection() {
           subtitle="Complimentary valet arrival, herbal welcome tea, and private check-in await you."
         />
 
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12">
+        <div className="mt-7 grid grid-cols-1 gap-5 sm:mt-12 sm:gap-8 lg:grid-cols-12">
           {/* Contact & Hours Card */}
           <FadeIn className="lg:col-span-6">
-            <div className="flex h-full flex-col justify-between rounded-2xl border border-[#E5DED2] bg-white p-7 shadow-xs sm:p-9">
+            <div className="flex h-full flex-col justify-between rounded-2xl border border-[#E5DED2] bg-white p-5 shadow-xs sm:p-9">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#F2EDE4] text-[#5E6B5C]">
@@ -124,7 +124,7 @@ export default function LocationContactSection() {
 
           {/* Sanctuary Architectural Preview */}
           <FadeIn delay={0.1} className="lg:col-span-6">
-            <div className="relative h-full min-h-[340px] overflow-hidden rounded-2xl border border-[#E5DED2] bg-[#EAE3D5]">
+            <div className="relative h-full min-h-[260px] overflow-hidden rounded-2xl border border-[#E5DED2] bg-[#EAE3D5] sm:min-h-[340px]">
               <Image
                 src={SPA_IMAGES.lounge}
                 alt="Aurelia wellness sanctuary arrival lounge and quiet garden courtyard"

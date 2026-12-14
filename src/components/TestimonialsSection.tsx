@@ -66,7 +66,7 @@ export default function TestimonialsSection() {
   return (
     <section
       id="reviews"
-      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#F2EDE4]/55 py-16 sm:py-24"
+      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#F2EDE4]/55 py-10 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -76,8 +76,8 @@ export default function TestimonialsSection() {
         />
 
         {/* Overall Rating Strip + Leave a Review CTA */}
-        <FadeIn className="mt-10">
-          <div className="flex flex-col items-center justify-between gap-6 rounded-2xl border border-[#E5DED2] bg-white px-6 py-5 shadow-xs sm:flex-row sm:px-8">
+        <FadeIn className="mt-6 sm:mt-10">
+          <div className="flex flex-col items-center justify-between gap-4 rounded-2xl border border-[#E5DED2] bg-white px-5 py-4 shadow-xs sm:flex-row sm:gap-6 sm:px-8 sm:py-5">
             <div className="flex flex-wrap items-center justify-center gap-4 sm:justify-start">
               <div className="flex items-baseline gap-1.5">
                 <span className="font-serif text-4xl font-semibold text-[#1F1D1A]">
@@ -239,7 +239,7 @@ export default function TestimonialsSection() {
         </AnimatePresence>
 
         {/* Treatment Filter Pills */}
-        <div className="mt-7 flex flex-wrap items-center justify-center gap-2">
+        <div className="mt-5 flex flex-nowrap items-center justify-start gap-2 overflow-x-auto pb-1 sm:mt-7 sm:flex-wrap sm:justify-center sm:overflow-visible sm:pb-0">
           {FILTER_OPTIONS.map((option) => {
             const active = activeFilter === option;
             return (
@@ -247,7 +247,7 @@ export default function TestimonialsSection() {
                 key={option}
                 type="button"
                 onClick={() => setActiveFilter(option)}
-                className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
+                className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition sm:px-4 ${
                   active
                     ? "bg-[#1F1D1A] text-[#FAF8F4]"
                     : "border border-[#E5DED2] bg-white text-[#5E5850] hover:border-[#B89B6A] hover:text-[#1F1D1A]"
@@ -260,10 +260,10 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Review Cards */}
-        <div className="mt-9 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid grid-cols-1 gap-4 sm:mt-9 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filteredReviews.map((item, idx) => (
             <FadeIn key={item.id} delay={idx * 0.05}>
-              <blockquote className="flex h-full flex-col justify-between rounded-2xl border border-[#E5DED2] bg-white p-7 shadow-xs">
+              <blockquote className="flex h-full flex-col justify-between rounded-2xl border border-[#E5DED2] bg-white p-5 shadow-xs sm:p-7">
                 <div>
                   <div className="flex items-center justify-between">
                     <div className="flex gap-1 text-[#B89B6A]">

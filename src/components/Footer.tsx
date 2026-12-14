@@ -9,8 +9,8 @@ export default function Footer() {
 
   return (
     <footer className="bg-[#1F1D1A] text-[#E5DED2]">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
+        <div className="grid grid-cols-1 gap-7 sm:gap-10 md:grid-cols-12">
           {/* Brand */}
           <div className="md:col-span-4">
             <div className="flex items-center gap-3">
@@ -166,7 +166,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#E5DED2]/60 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-5 text-center text-xs text-[#E5DED2]/60 sm:mt-12 sm:flex-row sm:pt-6 sm:text-left">
           <p>
             © {new Date().getFullYear()} {SITE_CONFIG.brandName}. All rights reserved.
           </p>

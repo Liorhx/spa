@@ -10,13 +10,13 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#FAF8F4] py-16 sm:py-24"
+      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#FAF8F4] py-10 sm:py-16 lg:py-24"
     >
-      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-7 px-4 sm:gap-12 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
         {/* Left Image Frame */}
         <FadeIn className="lg:col-span-6">
           <div className="relative">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-[#E5DED2] bg-[#F2EDE4] shadow-sm sm:aspect-[5/4]">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-[#E5DED2] bg-[#F2EDE4] shadow-sm sm:aspect-[5/4]">
               <Image
                 src={SPA_IMAGES.about}
                 alt="Aurelia luxury private spa suite with twin linen massage beds and warm oak wall"
@@ -27,7 +27,7 @@ export default function AboutSection() {
             </div>
 
             {/* Quiet Luxury Accent Card */}
-            <div className="mt-4 rounded-xl border border-[#E5DED2] bg-white p-5 shadow-sm sm:absolute sm:-bottom-6 sm:-right-6 sm:mt-0 sm:max-w-[260px]">
+            <div className="mt-3 rounded-xl border border-[#E5DED2] bg-white p-4 shadow-sm sm:absolute sm:-bottom-6 sm:-right-6 sm:mt-0 sm:max-w-[260px] sm:p-5">
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#5E6B5C]">
                 <Leaf className="h-4 w-4" />
                 <span>Holistic Ethos</span>
@@ -52,7 +52,7 @@ export default function AboutSection() {
           />
 
           <FadeIn delay={0.12}>
-            <p className="mt-5 text-sm leading-relaxed text-[#5E5850] sm:text-base">
+            <p className="mt-3.5 text-sm leading-relaxed text-[#5E5850] sm:mt-5 sm:text-base">
               Inspired by timeless Eastern healing rituals and modern anatomical
               bodywork, our private suites invite you to step away from constant digital
               noise. Before each treatment, your therapist conducts a brief sensory
@@ -60,22 +60,22 @@ export default function AboutSection() {
               exact state of mind and body.
             </p>
 
-            <div className="mt-8 grid grid-cols-3 gap-4 border-y border-[#E5DED2] py-6">
+            <div className="mt-5 grid grid-cols-3 gap-3 border-y border-[#E5DED2] py-4 sm:mt-8 sm:gap-4 sm:py-6">
               <div>
-                <p className="font-serif text-3xl font-medium text-[#1F1D1A]">100%</p>
-                <p className="mt-1 text-xs text-[#5E5850]">Pure Botanical Oils</p>
+                <p className="font-serif text-2xl font-medium text-[#1F1D1A] sm:text-3xl">100%</p>
+                <p className="mt-0.5 text-[11px] text-[#5E5850] sm:mt-1 sm:text-xs">Pure Botanical Oils</p>
               </div>
               <div>
-                <p className="font-serif text-3xl font-medium text-[#1F1D1A]">8</p>
-                <p className="mt-1 text-xs text-[#5E5850]">Private Spa Suites</p>
+                <p className="font-serif text-2xl font-medium text-[#1F1D1A] sm:text-3xl">8</p>
+                <p className="mt-0.5 text-[11px] text-[#5E5850] sm:mt-1 sm:text-xs">Private Spa Suites</p>
               </div>
               <div>
-                <p className="font-serif text-3xl font-medium text-[#1F1D1A]">4.9★</p>
-                <p className="mt-1 text-xs text-[#5E5850]">Guest Satisfaction</p>
+                <p className="font-serif text-2xl font-medium text-[#1F1D1A] sm:text-3xl">4.9★</p>
+                <p className="mt-0.5 text-[11px] text-[#5E5850] sm:mt-1 sm:text-xs">Guest Satisfaction</p>
               </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center gap-5">
+            <div className="mt-5 flex flex-wrap items-center gap-4 sm:mt-8 sm:gap-5">
               <Link
                 href="/experiences"
                 className="inline-flex items-center gap-2 rounded-full bg-[#1F1D1A] px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#FAF8F4] transition hover:bg-[#5E6B5C]"

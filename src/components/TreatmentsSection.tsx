@@ -16,7 +16,7 @@ export default function TreatmentsSection({
   return (
     <section
       id="treatments"
-      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#F2EDE4]/55 py-16 sm:py-24"
+      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#F2EDE4]/55 py-10 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -25,7 +25,7 @@ export default function TreatmentsSection({
           subtitle="Six restorative rituals thoughtfully crafted to release physical tension, nourish skin, and restore inner stillness."
         />
 
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        <div className="mt-7 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-8">
           {TREATMENTS.map((treatment: Treatment, index: number) => (
             <FadeIn key={treatment.id} delay={index * 0.06}>
               <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5DED2] bg-white shadow-xs transition duration-300 hover:-translate-y-1 hover:shadow-md">
@@ -44,28 +44,28 @@ export default function TreatmentsSection({
                 </div>
 
                 {/* Body */}
-                <div className="flex flex-1 flex-col justify-between p-6">
+                <div className="flex flex-1 flex-col justify-between p-4 sm:p-6">
                   <div>
                     <div className="flex items-baseline justify-between gap-3">
-                      <h3 className="font-serif text-2xl font-medium text-[#1F1D1A]">
+                      <h3 className="font-serif text-xl font-medium text-[#1F1D1A] sm:text-2xl">
                         {treatment.name}
                       </h3>
-                      <span className="shrink-0 font-serif text-xl font-semibold text-[#5E6B5C]">
+                      <span className="shrink-0 font-serif text-lg font-semibold text-[#5E6B5C] sm:text-xl">
                         {treatment.price}
                       </span>
                     </div>
 
-                    <div className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-[#8B7355]">
+                    <div className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-medium text-[#8B7355] sm:mt-2">
                       <Clock className="h-3.5 w-3.5" />
                       <span>{treatment.duration}</span>
                     </div>
 
-                    <p className="mt-3 text-sm leading-relaxed text-[#5E5850]">
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#5E5850] sm:mt-3">
                       {treatment.shortDesc}
                     </p>
                   </div>
 
-                  <div className="mt-6 flex items-center justify-between border-t border-[#E5DED2] pt-4">
+                  <div className="mt-4 flex items-center justify-between border-t border-[#E5DED2] pt-3.5 sm:mt-6 sm:pt-4">
                     <button
                       type="button"
                       onClick={() => onSelectTreatment(treatment.name)}
@@ -88,7 +88,7 @@ export default function TreatmentsSection({
           ))}
         </div>
 
-        <FadeIn className="mt-12 text-center">
+        <FadeIn className="mt-7 text-center sm:mt-12">
           <Link
             href="/treatments"
             className="inline-flex items-center gap-2 rounded-full border border-[#1F1D1A] px-7 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#1F1D1A] transition hover:bg-[#1F1D1A] hover:text-[#FAF8F4]"

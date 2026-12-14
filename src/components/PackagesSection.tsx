@@ -15,7 +15,7 @@ export default function PackagesSection({
   return (
     <section
       id="experiences"
-      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#F2EDE4]/55 py-16 sm:py-24"
+      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#F2EDE4]/55 py-10 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -24,7 +24,7 @@ export default function PackagesSection({
           subtitle="Multi-ritual sanctuary journeys designed for unhurried immersion and thoughtful value."
         />
 
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <div className="mt-7 grid grid-cols-1 gap-5 sm:mt-12 sm:gap-8 lg:grid-cols-3">
           {SPA_PACKAGES.map((pkg, idx) => (
             <FadeIn key={pkg.id} delay={idx * 0.08}>
               <div
@@ -55,7 +55,7 @@ export default function PackagesSection({
                   )}
                 </div>
 
-                <div className="flex flex-1 flex-col justify-between p-7">
+                <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
                   <div>
                     <div className="flex items-center justify-between text-xs font-medium">
                       <span
@@ -103,7 +103,7 @@ export default function PackagesSection({
                   <button
                     type="button"
                     onClick={() => onSelectPackage(pkg.name)}
-                    className={`mt-8 w-full rounded-full py-3.5 text-xs font-semibold uppercase tracking-[0.16em] transition ${
+                    className={`mt-6 w-full rounded-full py-3 text-xs font-semibold uppercase tracking-[0.16em] transition sm:mt-8 sm:py-3.5 ${
                       pkg.featured
                         ? "bg-[#D9C39E] text-[#1F1D1A] hover:bg-[#FAF8F4]"
                         : "bg-[#1F1D1A] text-[#FAF8F4] hover:bg-[#5E6B5C]"

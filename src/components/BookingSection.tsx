@@ -130,7 +130,7 @@ export default function BookingSection({
   return (
     <section
       id="booking"
-      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#FAF8F4] py-16 sm:py-24"
+      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#FAF8F4] py-10 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -139,8 +139,8 @@ export default function BookingSection({
           subtitle="Select your treatment, preferred date, and time below. Confirm directly or send your request straight to our WhatsApp concierge."
         />
 
-        <FadeIn className="mt-12">
-          <div className="overflow-hidden rounded-3xl border border-[#E5DED2] bg-white p-6 shadow-sm sm:p-10">
+        <FadeIn className="mt-7 sm:mt-12">
+          <div className="overflow-hidden rounded-2xl border border-[#E5DED2] bg-white p-5 shadow-sm sm:rounded-3xl sm:p-10">
             {submittedRef ? (
               <div className="py-6 text-center">
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#5E6B5C]/15 text-[#5E6B5C]">

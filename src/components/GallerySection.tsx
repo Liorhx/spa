@@ -53,7 +53,7 @@ export default function GallerySection() {
   return (
     <section
       id="gallery"
-      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#FAF8F4] py-16 sm:py-24"
+      className="scroll-mt-20 border-b border-[#E5DED2] bg-[#FAF8F4] py-10 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -63,7 +63,7 @@ export default function GallerySection() {
         />
 
         {/* Category Filter Tabs */}
-        <div className="mt-9 flex flex-wrap items-center justify-center gap-2">
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:mt-9">
           {CATEGORIES.map((category) => {
             const isActive = activeCategory === category;
             return (
@@ -87,7 +87,7 @@ export default function GallerySection() {
         </div>
 
         {/* Gallery Grid */}
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid grid-cols-1 gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {filteredItems.map((item, idx) => (
             <FadeIn key={item.id} delay={idx * 0.05}>
               <button

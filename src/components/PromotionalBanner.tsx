@@ -17,7 +17,7 @@ export default function PromotionalBanner({
   );
 
   return (
-    <section className="relative overflow-hidden bg-[#1F1D1A] py-20 text-[#FAF8F4] sm:py-28">
+    <section className="relative overflow-hidden bg-[#1F1D1A] py-12 text-[#FAF8F4] sm:py-20 lg:py-28">
       <Image
         src={SPA_IMAGES.promo}
         alt="Tranquil spa relaxation lounge bathed in warm natural afternoon sunlight"

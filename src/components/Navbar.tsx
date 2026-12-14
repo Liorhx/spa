@@ -38,7 +38,7 @@ export default function Navbar({ onBookNow }: NavbarProps) {
           : "border-b border-[#E5DED2]/60 bg-[#FAF8F4]/90 backdrop-blur-sm"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2.5 sm:px-6 sm:py-3.5 lg:px-8">
         {/* Brand Logo */}
         <Link href="/" className="group flex items-center gap-3">
           <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#B89B6A]/50 bg-[#F2EDE4] font-serif text-xl font-semibold text-[#1F1D1A] transition group-hover:border-[#B89B6A]">
